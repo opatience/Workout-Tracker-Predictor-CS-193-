@@ -1,12 +1,15 @@
 import React from 'react';
+import Templates from './Templates.jsx';
 
 export default function App() {
+  if (window.location.pathname === '/templates') return <Templates />;
+
   return (
-    <main>
+    <main className="landing">
       <h1>Welcome to <span>[INSERT NAME]</span></h1>
       <div className="actions">
-        <button type="button" disabled>Sign up</button>
-        <button type="button" disabled>Log in</button>
+        <a className="button" href="/templates">Sign up</a>
+        <a className="button secondary" href="/templates">Log in</a>
       </div>
     </main>
   );
