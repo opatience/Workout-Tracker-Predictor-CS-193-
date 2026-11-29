@@ -6,7 +6,7 @@ export default function App() {
 
   return (
     <main className="landing">
-      <h1>Welcome to <span>[INSERT NAME]</span></h1>
+      <h1>Welcome to <span>Workout Predictor</span></h1>
       <div className="actions">
         <a className="button" href="/templates">Sign up</a>
         <a className="button secondary" href="/templates">Log in</a>
