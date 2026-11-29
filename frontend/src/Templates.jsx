@@ -11,11 +11,24 @@ export default function Templates() {
               <label>Exercise
                 <select defaultValue="">
                   <option value="" disabled>Select exercise</option>
-                  <option>Dumbell Bench Press</option>
-                  <option>Leg Press</option>
-                  <option>Tricep Pulldown</option>
-                  <option>Lat pulldown</option>
-                  <option>Seated row</option>
+                  <option>Bench Press (Dumbbell)</option>
+                  <option>Bicep Curl (Dumbbell)</option>
+                  <option>Cable Tricep Crosses</option>
+                  <option>Incline Chest Press (Machine)</option>
+                  <option>Incline Curl (Dumbbell)</option>
+                  <option>Lat Pulldown (Cable)</option>
+                  <option>Lateral Raise (Cable)</option>
+                  <option>Leg Extension (Machine)</option>
+                  <option>Lying Leg Curl (Machine)</option>
+                  <option>Pec Fly</option>
+                  <option>Preacher Curl (Machine)</option>
+                  <option>Rear Deltoids</option>
+                  <option>Seated Leg Press (Machine)</option>
+                  <option>Seated Row (Machine)</option>
+                  <option>Shoulder Press (Machine)</option>
+                  <option>Standing Calf Raise (Machine)</option>
+                  <option>Triceps Extension (Machine)</option>
+                  <option>Triceps Pushdown (Cable)</option>
                 </select>
               </label>
               <label>Sets<input type="number" min="1" defaultValue="1" /></label>
