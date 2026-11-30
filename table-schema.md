@@ -31,5 +31,5 @@ user+name cols are the primary key.
 | completion | timestamp |
 | set | integer |
 | reps | integer |
-| weight | integer |
+| weight | numeric |
 
