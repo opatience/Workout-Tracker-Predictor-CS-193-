@@ -70,6 +70,8 @@ EXAMPLE OF PROJECT RUNNING
 - [x] Fit a linear regression model on set history and save suggestions after each workout so the next workout can prefill reps and weight.
 - [x] Add a HEVY CSV import script that writes completed sets to Supabase. Merge the feature branch into `main`.
 
+## Demo
+https://www.youtube.com/watch?v=SobPgmGGnSI
 
 ## Old Parts of Readme
 
