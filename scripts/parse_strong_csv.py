@@ -39,7 +39,8 @@ def write_relevant_rows(db, myDF, username, write=False):
         })
 
     #add all the rows
-    db.table("sets").insert(rows).execute()
+    if write:
+        db.table("sets").insert(rows).execute()
 
 
 
