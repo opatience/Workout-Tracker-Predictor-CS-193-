@@ -1,3 +1,5 @@
+//need to add a back button if i have time
+
 export default function Login() {
   const isSignup = new URLSearchParams(window.location.search).get('mode') === 'signup';
 
@@ -8,6 +10,8 @@ export default function Login() {
     if (!usernameInput.reportValidity()) return;
 
     let response;
+
+    //oops this is gross
     if (isSignup) {
         response = await fetch('/api/create-account', {
             method: 'POST',
@@ -17,15 +21,22 @@ export default function Login() {
             body: JSON.stringify({ username: usernameInput.value })
         });
     } else {
-        response = await fetch()
+        response = await fetch("/api/check-account", {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ username: usernameInput.value })
+        })
     }
 
     if (response.ok) {
             sessionStorage.setItem('username', usernameInput.value);
             window.location.href = '/templates';
-    } else {
+    } else {      
         //add more robust error handling if time
          alert(isSignup ? "Username Taken" : "Username not Found");
+         console.log("Error code:", response.status);
     }
 
   }
