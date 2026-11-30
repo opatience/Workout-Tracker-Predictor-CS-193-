@@ -4,6 +4,7 @@ Because my tables are stored on supabase, i figured the easiest way for you to b
 ## Table 1 - users
 
 Since this is a simple project, there is no password authentication.
+user is a unique constraint
 
 | Column | Type |
 | --- | --- |
@@ -16,7 +17,7 @@ user+name cols are the primary key.
 
 | Column | Type |
 | --- | --- |
-| user | text |
+| account | text |
 | name | text |
 | exercises | json |
 

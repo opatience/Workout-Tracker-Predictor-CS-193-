@@ -133,3 +133,65 @@ input, select {
   gap: 12px;
   text-align: left;
 }
+
+.workout {
+  width: 100%;
+  max-width: 540px;
+  margin: auto;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.workout section {
+  margin-top: 24px;
+}
+
+.workout h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.workout table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.workout th,
+.workout td {
+  padding: 4px;
+  text-align: left;
+}
+
+.workout thead th:first-child {
+  width: 48px;
+}
+
+.workout thead th:last-child {
+  width: 56px;
+  white-space: nowrap;
+}
+
+.workout th:last-child,
+.workout td:last-child {
+  text-align: center;
+}
+
+.workout input[type="checkbox"] {
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  vertical-align: middle;
+  accent-color: #d1845e;
+}
+
+.workout .actions {
+  justify-content: flex-start;
+  margin-top: 24px;
+}
+
+.workout button:disabled,
+.template-picker button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
