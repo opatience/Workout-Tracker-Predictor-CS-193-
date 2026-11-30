@@ -154,9 +154,9 @@ export default function Templates() {
       <Workout
         template={activeWorkout}
         onBack={() => setActiveWorkout(null)}
-        onSaved={() => {
+        onSaved={async () => {
+          await loadTemplates();
           setActiveWorkout(null);
-          alert("Workout saved.");
         }}
       />
     );
